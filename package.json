@@ -1,0 +1,20 @@
+{
+  "name": "h-inc",
+  "version": "0.0.0",
+  "description": "",
+  "homepage": "https://github.com/bahrus/h-inc#readme",
+  "bugs": {
+    "url": "https://github.com/bahrus/h-inc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bahrus/h-inc.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
